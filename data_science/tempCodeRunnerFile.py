@@ -1,0 +1,5 @@
+logging.debug('Value is 1')
+# logging.info('Value is 1')
+# logging.warning('you have beeen warned')
+# logging.error('ghjkl;./')
+# logging.debug('Value is 1')

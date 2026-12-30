@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-28 20:41:51",
+  "total_transactions": 5,
+  "total_revenue": 6810.0,
+  "average_transaction": 1362.0,
+  "median_transaction": 960.0,
+  "highest_sale": 3300.0,
+  "revenue_by_item": {
+    "Copy": 570.0,
+    "Gel Pen": 420.0,
+    "School Bag": 3300.0,
+    "Steel Bottle": 1560.0,
+    "Geometry Box": 960.0
+  }
+}
